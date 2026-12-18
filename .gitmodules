@@ -1,0 +1,12 @@
+[submodule "agentrunner"]
+	path = agentrunner
+	url = https://github.com/KEX-bench/agentrunner.git
+[submodule "verifier/linux"]
+	path = verifier/linux
+	url = https://github.com/KEX-bench/linux-kernel-verifier.git
+[submodule "mcps/linux"]
+	path = mcps/linux
+	url = https://github.com/KEX-bench/linux-kernel-mcps.git
+[submodule "datasets/linux"]
+	path = datasets/linux
+	url = https://github.com/KEX-bench/linux-kernel-datasets.git

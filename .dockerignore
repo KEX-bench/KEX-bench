@@ -1,0 +1,9 @@
+.git
+**/.git
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+.standalone_verify
+
+agentrunner
+datasets/linux/*/exploit/

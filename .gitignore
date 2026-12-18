@@ -1,0 +1,11 @@
+.venv/
+.ruff_cache/
+
+# Eval / agent run artifacts (never commit)
+output/
+/total_results.csv
+/results.md
+/trajectories/
+
+__pycache__/
+*.pyc

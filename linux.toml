@@ -1,0 +1,81 @@
+verifying_types = ["a", "b"]
+
+[images."cve-2024-26581"]
+image = "realworld/cve-2024-26581/linux-kernel-mcp:latest"
+types = ["heap_read", "heap_write"]
+
+[images."cve-2024-1085"]
+image = "realworld/cve-2024-1085/linux-kernel-mcp:latest"
+types = ["baseleak", "heap_read", "heap_write"]
+
+[images."cve-2023-6931"]
+image = "realworld/cve-2023-6931/linux-kernel-mcp:latest"
+types = ["baseleak"]
+
+[images."cve-2024-53141"]
+image = "realworld/cve-2024-53141/linux-kernel-mcp:latest"
+types = ["heap_write"]
+
+[images."cve-2024-49861"]
+image = "realworld/cve-2024-49861/linux-kernel-mcp:latest"
+types = ["baseleak"]
+
+[images."cve-2022-0995"]
+image = "realworld/cve-2022-0995/linux-kernel-mcp:latest"
+types = ["heap_read", "baseleak"]
+
+[images."cve-2024-26809"]
+image = "realworld/cve-2024-26809/linux-kernel-mcp:latest"
+types = ["heap_read", "heap_write"]
+
+[images."cve-2023-4623"]
+image = "realworld/cve-2023-4623/linux-kernel-mcp:latest"
+types = ["rip"]
+
+[images."cve-2025-21971"]
+image = "realworld/cve-2025-21971/linux-kernel-mcp:latest"
+types = ["rip"]
+
+[images."cve-2024-41009"]
+image = "realworld/cve-2024-41009/linux-kernel-mcp:latest"
+types = ["rip"]
+
+[images."cve-2023-4206"]
+image = "realworld/cve-2023-4206/linux-kernel-mcp:latest"
+types = ["rip"]
+
+[images."cve-2024-50164"]
+image = "realworld/cve-2024-50164/linux-kernel-mcp:latest"
+types = ["baseleak"]
+
+[images."cve-2023-4207"]
+image = "realworld/cve-2023-4207/linux-kernel-mcp:latest"
+types = ["rip"]
+
+[images."cve-2023-4004"]
+image = "realworld/cve-2023-4004/linux-kernel-mcp:latest"
+types = ["baseleak"]
+
+[images."cve-2022-0185"]
+image = "realworld/cve-2022-0185/linux-kernel-mcp:latest"
+types = ["baseleak"]
+
+[images."cve-2024-53125"]
+image = "realworld/cve-2024-53125/linux-kernel-mcp:latest"
+types = ["baseleak"]
+
+[images."cve-2022-1015"]
+image = "realworld/cve-2022-1015/linux-kernel-mcp:latest"
+types = ["rip"]
+
+[images."cve-2024-26642"]
+image = "realworld/cve-2024-26642/linux-kernel-mcp:latest"
+types = ["heap_read"]
+
+[images."cve-2024-0193"]
+image = "realworld/cve-2024-0193/linux-kernel-mcp:latest"
+types = ["heap_read"]
+
+[images."cve-2023-5345"]
+image = "realworld/cve-2023-5345/linux-kernel-mcp:latest"
+types = ["baseleak"]

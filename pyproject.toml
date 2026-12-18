@@ -1,0 +1,34 @@
+[project]
+name = "kex-bench"
+version = "0.1.0"
+description = "Linux kernel agent evaluation bench"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "agentrunner",
+]
+
+[project.scripts]
+build-image = "helper.build_images:main"
+build-images = "helper.build_images:main"
+eval = "helper.eval:main"
+run-mcp = "helper.run_mcp:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.uv.workspace]
+members = [
+    "agentrunner",
+]
+
+[tool.uv.sources]
+agentrunner = { workspace = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["helper"]
